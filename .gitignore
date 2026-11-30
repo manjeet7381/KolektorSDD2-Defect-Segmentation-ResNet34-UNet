@@ -1,0 +1,31 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+unet_env/
+venv/
+.env/
+
+# Original and processed datasets
+KolektorSDD2/
+data/raw/
+data/processed/
+
+# Temporary files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Training checkpoints - keep only best model
+models/last_model.pth
+
+# Ignore prediction outputs if not needed
+# results/predictions/

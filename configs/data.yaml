@@ -1,0 +1,35 @@
+
+# Project 3: KolektorSDD2 Defect Segmentation
+
+project_name: KolektorSDD2_ResNet34_UNet
+
+# Dataset paths (relative to project root)
+dataset_root: data/processed
+
+train_images: train/images
+train_masks: train/masks
+
+val_images: val/images
+val_masks: val/masks
+
+test_images: test/images
+test_masks: test/masks
+
+# Model
+model:
+  encoder: resnet34
+  pretrained: true
+  num_classes: 1
+
+# Training
+training:
+  image_size: 256
+  batch_size: 8
+  epochs: 50
+  learning_rate: 0.0001
+  num_workers: 0
+  seed: 42
+
+# Output
+output_dir: results
+checkpoint_dir: models

@@ -1,0 +1,9 @@
+{
+    "pixel_precision": 0.9008954943964547,
+    "pixel_recall": 0.4362747991769846,
+    "dice_coefficient": 0.5878652895392005,
+    "iou": 0.4162954746345493,
+    "pixel_accuracy": 0.9979526474181385,
+    "threshold": 0.5,
+    "device": "cuda"
+}
